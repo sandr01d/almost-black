@@ -29,6 +29,10 @@ Copy the content of alacritty/almost-black.toml to the color section of ~/.confi
 1. Click Install from File...
 1. Select plasma/AlmostBlack.colors
 
+### KMSCON
+
+Copy the content of kmscon/almost-black.conf to /etc/kmscon/kmscon.conf
+
 ### Konsole
 
 ![](.github/Images/screenshot-konsole.png)
