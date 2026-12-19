@@ -12,7 +12,9 @@ A dark color scheme
 
 Copy the content of alacritty/almost-black.toml to the color section of ~/.config/alacritty/alacritty.toml
 
-### DankMaterialShell
+### Dux Modular Shell
+
+![](.github/Images/screenshot-dms.png)
 
 1. Open the settings
 2. Navigate to Personalization > Theme & Colors
